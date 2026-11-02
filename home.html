@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nike | Step Into Your Style</title>
+
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+    <!-- =============== HEADER =============== -->
+    <header class="header">
+
+        <!-- Logo -->
+        <a href="./home.html" class="logo">
+            <img src="./photo2/logo.jpg" alt="Nike Store Logo">
+        </a>
+
+        <!-- Navigation Links -->
+        <nav class="bars">
+            <a href="./home.html" class="active">Home</a>
+            <a href="./men's page.html">Men</a>
+            <a href="./women's page.html">Women</a>
+            <a href="./new arrivals.html">New Arrivals</a>
+        </nav>
+
+        <!-- Search Box -->
+        <form class="header-search" action="#" role="search">
+            <input
+                type="search"
+                name="searchbox"
+                placeholder="Search sneakers..."
+                aria-label="Search sneakers"
+            >
+
+            <button type="submit" aria-label="Search">
+                <img src="./svgs/search-svgrepo-com.svg" alt="">
+            </button>
+        </form>
+
+        <!-- Cart Button -->
+        <button type="button" class="cart" id="cartBtn">
+            <img src="./svgs/cart-shopping-solid-full.svg" alt="">
+            <span>Cart</span>
+        </button>
+
+        <!-- Account Links -->
+        <div class="header-actions">
+            <a href="./nike loginpage.html" class="login">Login</a>
+            <a href="" class="register">Register</a>
+        </div>
+
+        
+
+        <!-- =============== CART DROPDOWN =============== -->
+        <div id="cartDrop" class="cart-drop">
+
+            <div class="your-cart">
+                <span>
+                    Your Cart
+                    <strong id="count" class="count">(0)</strong>
+                </span>
+
+                <button type="button" id="exit" class="exit">X</button>
+            </div>
+
+            <div class="cart-content">
+                <!-- Cart items will appear here later -->
+            </div>
+
+            <div id="calculation" class="calculation">
+
+                <div class="subtotal">
+                    <span class="active">Subtotal</span>
+                    <strong>₦21,700</strong>
+                </div>
+
+                <div class="delivery">
+                    <span class="active">Delivery Fee</span>
+                    <strong>₦21,700</strong>
+                </div>
+
+                <div class="total">
+                    <span class="active">Total</span>
+                    <strong>₦21,700</strong>
+                </div>
+
+            </div>
+
+            <button type="button" class="checkout">
+                Proceed to checkout →
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =============== HERO SECTION =============== -->
+    <main>
+
+        <section class="hero">
+
+            <!-- Main Hero Text -->
+            <div class="content">
+
+                <p class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    NEW COLLECTION — 2026
+                </p>
+
+                <h1>
+                    STEP INTO<br>
+                    <span>YOUR STYLE.</span>
+                </h1>
+
+                <p class="description">
+                    Designed for movement.<br>
+                    Built for everyday.
+                </p>
+
+                <a href="./men's page.html" class="shop-button">
+                    SHOP NOW <span>→</span>
+                </a>
+
+            </div>
+
+            <!-- Floating Product Card -->
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img
+                        src="./nike photo/nike white shoe.png"
+                        alt="Nike Air Force 1 white sneaker"
+                    >
+                </div>
+
+                <div class="product-info">
+
+                    <p class="product-label">BEST SELLER</p>
+
+                    <h2>AIR FORCE 1</h2>
+
+                    <p class="product-description">
+                        Iconic everyday sneaker
+                    </p>
+
+                    <strong class="price">₦150,000</strong>
+
+                    <a href="./nike loginpage.html" class="cart-button">
+                        Add to cart <span>→</span>
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Discount Offer -->
+            <div class="offer">
+                <strong>20% OFF</strong>
+                <span>Selected Sneakers</span>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <a href="#featured" class="scroll-down">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-arrow">↓</span>
+            </a>
+
+        </section>
+
+
+        <!-- =============== FEATURED SECTION =============== -->
+        <section class="featured" id="featured">
+
+            <div class="featured-heading">
+
+                <div>
+                    <p class="section-label">FIND YOUR NEXT PAIR</p>
+                    <h2>Step Into Something New.</h2>
+                </div>
+
+                <a href="./new arrivals.html" class="view-all">
+                    View New Arrivals →
+                </a>
+
+            </div>
+
+            <div class="category-grid">
+
+                <a href="./men's page.html" class="category-card men-card">
+                    <div class="category-overlay">
+                        <p>EXPLORE THE COLLECTION</p>
+                        <h3>Men's Collection</h3>
+                        <span>Shop Men →</span>
+                    </div>
+                </a>
+
+                <a href="./women's page.html" class="category-card women-card">
+                    <div class="category-overlay">
+                        <p>FIND YOUR STYLE</p>
+                        <h3>Women's Collection</h3>
+                        <span>Shop Women →</span>
+                    </div>
+                </a>
+
+                <a href="./new arrivals.html" class="category-card arrivals-card">
+                    <div class="category-overlay">
+                        <p>FRESH FROM NIKE</p>
+                        <h3>New Arrivals</h3>
+                        <span>Explore What's New →</span>
+                    </div>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =============== FOOTER =============== -->
+    <footer class="footer">
+
+        <a href="./home.html" class="footer-logo">NIKE<span>.</span></a>
+
+        <p>Move with confidence. Find your style.</p>
+
+        <div class="footer-links">
+            <a href="./home.html">Home</a>
+            <a href="./men's page.html">Men</a>
+            <a href="./women's page.html">Women</a>
+            <a href="./new arrivals.html">New Arrivals</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Nike Store Practice Project By
+            <em>MUNACHIMSO UWALAKA</em>.
+        </p>
+
+    </footer>
+    <script src="./home.js"></script>
+</body>
+</html>

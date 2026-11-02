@@ -1,0 +1,28 @@
+  *{
+                  padding: 0;
+                  margin: 0;
+                  box-sizing: border-box;
+            }
+            body{
+                  background: linear-gradient(360deg,rgba(0,0,0,0.4)),url(./Farm.png);
+                  background-position: center;
+                  background-attachment: fixed;
+                  background-repeat: no-repeat;
+                  background-size: cover;
+                  position: relative;
+                  z-index: -10;
+                  text-align: center;
+                  margin-top: 100px;
+            }
+        .let{
+                  background-color: aqua;
+                  font-family: 'Times New Roman', Times, serif;
+                  font-size: 2.7em;
+                  text-shadow: 10px 10px 10px rgba(0,0,0,0.4);
+                  transition: ease .2s;
+                  /* position: absolute; */
+                  letter-spacing: 40px;
+            }
+     .let:hover{
+                  transform:  scale(1.2) translateY(-40px);
+            }

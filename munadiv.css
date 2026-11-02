@@ -1,0 +1,19 @@
+*{
+      padding: ;
+}
+body{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: rgb(85, 83, 83);
+
+}
+div{height:350px;
+      width: 250px;
+    background-color: gainsboro;
+    border-radius:20px 10px;
+    padd
+}
+div a{
+     
+}

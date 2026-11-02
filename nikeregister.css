@@ -1,0 +1,144 @@
+*{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+}
+body{
+      height: 100vh;
+      width: 100%;
+      display: grid;
+      align-content: center;
+      justify-content: center;
+      background-color: #eaf9f7;
+      padding: 20px;
+      /* background-image: url(./nike\ logo.PNG);
+      background-size: cover; */
+}
+.maincontainer{
+      height: 650px;
+      width: 500px;
+      display: flex;
+      flex-direction: column;
+      /* justify-content: center; */
+      text-align: center;
+      gap: 10px;
+      border-radius: 30px;
+      box-shadow: 0px 16px 24px rgba(0,0,0,0.14), 0px 20px 31px rgba(0,0,0,0.12);
+      
+} 
+.heading-and-logo{
+      height: 15%;
+      width: 90%;
+      justify-content: center;
+      align-items: center;
+      margin: 10px 20px;
+      display: flex;
+      gap: 37px;
+      margin-left: 20px;
+      border-radius: 30px;
+      box-shadow: 0px 16px 24px rgba(0,0,0,0.14), 0px 20px 31px rgba(0,0,0,0.12);
+
+}    
+.heading-and-logo img{
+      border-radius: 50%;
+      border: solid  goldenrod;
+}
+.heading-and-logo img:hover{
+      transform: scale(1.4);
+      cursor: pointer;
+}
+.heading-and-logo h1:hover{
+      color: goldenrod;
+      cursor: pointer;
+}
+.container2{
+      height:43%;
+      width: 90%;
+      display: flex;
+      flex-direction: column;
+      border-radius:30px;
+      justify-content: center;
+      margin: 10px 20px;
+      text-align: center;
+      align-items: center;
+      box-shadow: 0px 16px 24px rgba(0,0,0,0.14), 0px 20px 31px rgba(0,0,0,0.12);
+}
+.container2 label{
+      font-size: 1.2em;
+      font-weight: bold;
+      cursor: pointer;
+}
+.container2 input{
+      height: 40px;
+      width: 85%;
+      text-align: center;
+      border-radius: 30px;
+      border: none;
+      font-size: 1.1em;
+      box-shadow: 0px 16px 24px rgba(0,0,0,0.14), 0px 20px 31px rgba(0,0,0,0.12);
+}
+
+.container2 input:hover{
+       cursor: pointer;
+      box-shadow:inset 0px 16px 24px rgba(0,0,0,0.14), 0px 20px 31px rgba(0,0,0,0.12);
+}
+.terms{
+      height:10%;
+      width: 88%;
+      margin: 10px 20px;
+      justify-content: center;
+      align-items: center;
+      align-content: center;
+      border-radius: 30px;
+      box-shadow: 0px 16px 24px rgba(0,0,0,0.14), 0px 20px 31px rgba(0,0,0,0.12);
+}
+
+.terms a{
+      text-decoration: none;
+}
+.container3{
+      height:26% ;
+      width: 90%;
+      gap: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      margin: 10px 20px;
+      align-items: center;
+      border-radius: 30px;
+      box-shadow: 0px 16px 24px rgba(0,0,0,0.14), 0px 20px 31px rgba(0,0,0,0.12);
+
+}
+.container3 .button{
+      height: 40%;
+      width: 80%;
+      display: flex;
+      align-items: center;
+      /* text-align: center; */
+      justify-content: center;
+      border-radius: 30px;
+      box-shadow: 0px 16px 24px rgba(0,0,0,0.14), 0px 20px 31px rgba(0,0,0,0.12);
+}
+.button button{
+      display: flex;
+      text-decoration: none;
+      border: none;
+      font-size: 1.4em;
+      text-align: center;
+      background: none;
+}
+.button:hover{
+      cursor: pointer;
+      box-shadow:inset 0px 16px 24px rgba(0,0,0,0.14), 0px 20px 31px rgba(0,0,0,0.12);
+}
+.login{
+      height: 40%;
+      width: 80%;
+      display: flex;
+      gap: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 30px;
+      /* box-shadow: 0px 16px 24px rgba(0,0,0,0.14), 0px 20px 31px rgba(0,0,0,0.12); */
+}
