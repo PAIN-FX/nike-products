@@ -1,15 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Nike | Step Into Your Style</title>
-
     <link rel="stylesheet" href="home.css">
 </head>
-
 <body>
 
     <!-- =============== HEADER =============== -->
@@ -36,64 +32,66 @@
                 placeholder="Search sneakers..."
                 aria-label="Search sneakers"
             >
-
             <button type="submit" aria-label="Search">
                 <img src="./svgs/search-svgrepo-com.svg" alt="">
             </button>
         </form>
 
-        <!-- Cart Button -->
-        <button type="button" class="cart" id="cartBtn">
-            <img src="./svgs/cart-shopping-solid-full.svg" alt="">
-            <span>Cart</span>
-        </button>
-
-        <!-- Account Links -->
+        <!-- Account Links and Cart -->
         <div class="header-actions">
+
+            <!-- Cart Button and Dropdown -->
+            <div class="cart-wrapper">
+
+                <button type="button" class="cart" id="cartBtn">
+                    <img src="./svgs/cart-shopping-solid-full.svg" alt="">
+                    <span>Cart</span>
+                </button>
+
+                <div id="cartDrop" class="cart-drop">
+
+                    <div class="your-cart">
+                        <span>
+                            Your Cart
+                            <strong id="count" class="count">(0)</strong>
+                        </span>
+
+                        <button type="button" id="exit" class="exit">X</button>
+                    </div>
+
+                    <div class="cart-content">
+                        <!-- Cart items will appear here later -->
+                    </div>
+
+                    <div id="calculation" class="calculation">
+
+                        <div class="subtotal">
+                            <span class="active">Subtotal</span>
+                            <strong>₦21,700</strong>
+                        </div>
+
+                        <div class="delivery">
+                            <span class="active">Delivery Fee</span>
+                            <strong>₦21,700</strong>
+                        </div>
+
+                        <div class="total">
+                            <span class="active">Total</span>
+                            <strong>₦21,700</strong>
+                        </div>
+
+                    </div>
+
+                    <button type="button" class="checkout">
+                        Proceed to checkout →
+                    </button>
+
+                </div>
+
+            </div>
+
             <a href="./nike loginpage.html" class="login">Login</a>
             <a href="" class="register">Register</a>
-        </div>
-
-        
-
-        <!-- =============== CART DROPDOWN =============== -->
-        <div id="cartDrop" class="cart-drop">
-
-            <div class="your-cart">
-                <span>
-                    Your Cart
-                    <strong id="count" class="count">(0)</strong>
-                </span>
-
-                <button type="button" id="exit" class="exit">X</button>
-            </div>
-
-            <div class="cart-content">
-                <!-- Cart items will appear here later -->
-            </div>
-
-            <div id="calculation" class="calculation">
-
-                <div class="subtotal">
-                    <span class="active">Subtotal</span>
-                    <strong>₦21,700</strong>
-                </div>
-
-                <div class="delivery">
-                    <span class="active">Delivery Fee</span>
-                    <strong>₦21,700</strong>
-                </div>
-
-                <div class="total">
-                    <span class="active">Total</span>
-                    <strong>₦21,700</strong>
-                </div>
-
-            </div>
-
-            <button type="button" class="checkout">
-                Proceed to checkout →
-            </button>
 
         </div>
 
@@ -142,7 +140,6 @@
                 <div class="product-info">
 
                     <p class="product-label">BEST SELLER</p>
-
                     <h2>AIR FORCE 1</h2>
 
                     <p class="product-description">
@@ -243,6 +240,8 @@
         </p>
 
     </footer>
+
     <script src="./home.js"></script>
+
 </body>
 </html>

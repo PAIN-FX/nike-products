@@ -1,3 +1,5 @@
+/* =============== ROOT VARIABLES =============== */
+
 :root {
     --black: #111111;
     --white: #ffffff;
@@ -6,7 +8,14 @@
     --dark-gray: #1c1c1c;
     --red: #e60012;
     --border: #e5e5e5;
+
+    /* Additional variables used by the CSS */
+    --transition: 0.3s ease;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
+
+
+/* =============== GENERAL RESET =============== */
 
 * {
     margin: 0;
@@ -29,17 +38,27 @@ a {
     color: inherit;
 }
 
+
+/* =============== HEADER =============== */
+
 .header {
     min-height: 82px;
     padding: 18px 7%;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 25px;
+
     border-bottom: 1px solid var(--border);
     background: var(--white);
+
     position: relative;
+    z-index: 10;
 }
+
+
+/* Logo */
 
 .logo {
     font-size: 30px;
@@ -51,6 +70,9 @@ a {
 .logo span {
     color: var(--red);
 }
+
+
+/* Navigation */
 
 .nav {
     display: flex;
@@ -70,11 +92,24 @@ a {
     color: var(--red);
 }
 
+
+/* Header Actions */
+
 .header-actions {
     display: flex;
     align-items: center;
     gap: 12px;
+    flex-shrink: 0;
 }
+
+
+/* =============== CART WRAPPER =============== */
+
+.cart-wrapper {
+    position: relative;
+    flex-shrink: 0;
+}
+
 
 /* =============== CART BUTTON =============== */
 
@@ -112,6 +147,7 @@ a {
 }
 
 
+/* =============== LOGIN AND REGISTER =============== */
 
 .login,
 .register {
@@ -142,15 +178,15 @@ a {
 /* =============== CART DROPDOWN =============== */
 
 /*
-   The header is the reference point.
-   The dropdown is positioned below the header.
+   The cart wrapper is the reference point.
+   The dropdown opens directly below the Cart button.
 */
 
 .cart-drop {
     position: absolute;
 
-    top: 100%;
-    right: 3%;
+    top: calc(100% + 10px);
+    right: 0;
 
     width: 300px;
     height: 440px;
@@ -298,24 +334,29 @@ a {
 }
 
 
-/* Later, JavaScript can use this class to show the dropdown */
+/* JavaScript uses this class to show the dropdown */
 
 .cart-drop.appear {
     display: flex;
 }
 
 
+/* =============== HERO SECTION =============== */
 
 .hero {
     min-height: 470px;
     padding: 70px 8%;
+
     display: flex;
     align-items: center;
+
     background:
         linear-gradient(90deg, rgba(0,0,0,0.86), rgba(0,0,0,0.18)),
         url(./photo2/running.png);
+
     background-position: center;
     background-size: cover;
+
     color: var(--white);
 }
 
@@ -325,6 +366,7 @@ a {
 
 .eyebrow {
     margin-bottom: 14px;
+
     color: var(--red);
     font-size: 12px;
     font-weight: 800;
@@ -333,6 +375,7 @@ a {
 
 .hero h1 {
     margin-bottom: 18px;
+
     font-size: clamp(42px, 6vw, 72px);
     line-height: 0.98;
     font-weight: 900;
@@ -341,19 +384,28 @@ a {
 .hero-content > p:not(.eyebrow) {
     max-width: 430px;
     margin-bottom: 25px;
+
     color: #eeeeee;
     font-size: 16px;
     line-height: 1.7;
 }
 
+
+/* Hero Button */
+
 .btn {
     display: inline-block;
+
     padding: 14px 24px;
+
     border-radius: 30px;
+
     background: var(--red);
     color: var(--white);
+
     font-size: 14px;
     font-weight: 700;
+
     transition: transform 0.3s ease, background 0.3s ease;
 }
 
@@ -362,12 +414,16 @@ a {
     transform: translateY(-3px);
 }
 
+
+/* =============== PRODUCTS SECTION =============== */
+
 .products-section {
     padding: 75px 7%;
 }
 
 .section-heading {
     margin-bottom: 35px;
+
     display: flex;
     align-items: end;
     justify-content: space-between;
@@ -384,17 +440,26 @@ a {
     font-size: 14px;
 }
 
+
+/* Product Grid */
+
 .product-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 28px 20px;
 }
 
+
+/* Product Card */
+
 .product-card {
     overflow: hidden;
+
     border: 1px solid var(--border);
     border-radius: 10px;
+
     background: var(--white);
+
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -405,11 +470,17 @@ a {
 
 .product-card img {
     display: block;
+
     width: 100%;
     height: 230px;
+
     object-fit: cover;
+
     background: var(--light-grey);
 }
+
+
+/* Product Information */
 
 .product-info {
     padding: 18px;
@@ -417,6 +488,7 @@ a {
 
 .category {
     margin-bottom: 8px;
+
     color: var(--grey);
     font-size: 12px;
 }
@@ -428,18 +500,27 @@ a {
 
 .price {
     margin-bottom: 16px;
+
     font-size: 15px;
     font-weight: 800;
 }
 
+
+/* Product Button */
+
 .product-btn {
     display: block;
+
     padding: 11px;
+
     border: 1px solid var(--black);
     border-radius: 25px;
+
     text-align: center;
+
     font-size: 13px;
     font-weight: 700;
+
     transition: all 0.3s ease;
 }
 
@@ -448,14 +529,20 @@ a {
     background: var(--black);
 }
 
+
+/* =============== PROMO SECTION =============== */
+
 .promo {
     padding: 65px 20px;
+
     text-align: center;
+
     background: var(--light-grey);
 }
 
 .promo p {
     margin-bottom: 12px;
+
     color: var(--red);
     font-size: 12px;
     font-weight: 800;
@@ -464,13 +551,19 @@ a {
 
 .promo h2 {
     margin-bottom: 24px;
+
     font-size: clamp(28px, 4vw, 42px);
     font-weight: 900;
 }
 
+
+/* =============== FOOTER =============== */
+
 .footer {
     padding: 35px 7%;
+
     text-align: center;
+
     background: var(--black);
     color: var(--white);
 }
@@ -482,6 +575,7 @@ a {
 
 .footer p {
     margin-top: 8px;
+
     color: #cccccc;
     font-size: 13px;
 }
@@ -491,7 +585,11 @@ a {
     color: #888888;
 }
 
+
+/* =============== TABLET RESPONSIVENESS =============== */
+
 @media (max-width: 1000px) {
+
     .header {
         flex-wrap: wrap;
     }
@@ -505,9 +603,14 @@ a {
     .product-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
 }
 
+
+/* =============== MOBILE RESPONSIVENESS =============== */
+
 @media (max-width: 550px) {
+
     .header {
         padding: 18px 5%;
         gap: 15px;
@@ -536,6 +639,14 @@ a {
     .nav a {
         white-space: nowrap;
         font-size: 12px;
+    }
+
+    /* Cart dropdown stays below Cart on mobile */
+
+    .cart-drop {
+        right: 0;
+        width: min(300px, 90vw);
+        max-width: calc(100vw - 20px);
     }
 
     .hero {
@@ -576,4 +687,5 @@ a {
         padding: 9px 5px;
         font-size: 11px;
     }
+
 }
